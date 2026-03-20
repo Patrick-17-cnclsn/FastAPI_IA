@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-ollama
+langchain-groq
+langchain-community
+langchain-core
+sqlalchemy
+pydantic
+httpx
+python-dotenv
+
